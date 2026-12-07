@@ -1,0 +1,199 @@
+body {
+    border: 1px solid rgba(0, 0, 0, 0.212);
+    margin: 0px;
+    padding: 1px;
+
+
+
+}
+
+
+
+.container-galerie{
+
+
+
+    background-color: rgba(78, 78, 78, 0.055);
+
+    display: flex;
+    flex-direction: row;
+    /*justify-content: center;*/
+    align-items: flex-start;
+
+
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+.slot-image-a{
+
+    position: relative;
+    display: flex;
+    
+
+
+    flex-direction: column-reverse;
+    padding: 0px;
+
+
+}
+
+.galerie-image-a{
+
+    width: 40vh;
+    height: 25vh;
+    background-color: rgb(66, 66, 66);
+    border: 1px solid rgba(0, 0, 0, 0.212);
+
+}
+
+
+.galerie-texte-sur-image{
+
+    color:blue;
+    background-color: azure;
+
+    position:absolute;
+    z-index: 1;
+
+    left: 5%;
+}
+
+
+
+
+
+
+
+/*
+.marges-interne{
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+    background-color: rgba(185, 185, 185, 0.349);
+    border: 1px solid rgba(0, 0, 0, 0.212);
+
+}
+*/
+
+
+.conteneur-alignement-central{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+
+.largeur-max{
+
+
+    max-width: 1440px;
+    background-color: rgba(0, 0, 255, 0.349);
+
+}
+
+
+
+
+.section-accueil{
+
+
+    background-color: rgba(185, 185, 185, 0.349);
+    border: 1px solid rgba(0, 0, 0, 0.212);
+
+    height: 80vh;
+
+}
+
+
+
+.conteneur_texte-accueil{
+
+
+    padding-left: 8.33%;
+    padding-right: 8.33%;
+
+}
+
+.conteneur-titre-page-secondaires{
+
+
+width: 100%;
+min-height: 25vh;
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+
+
+background-color: rgb(161, 161, 161);
+
+
+}
+
+
+.conteneur-fond-noir{
+
+    background-color: rgb(24, 24, 24);
+    margin: 0px;
+    padding-top: 50px;
+    padding-left: 20%;
+    padding-right: 20%;
+    padding-bottom: 50px;
+
+    display: flex;
+    justify-content: center;
+
+
+}
+
+
+.texte-basique{
+
+    margin: 0px;
+    color: white;
+
+}
+
+.titre-page-secondaires{
+
+
+font-size: 4em;
+color: white;
+
+}
+
+
+.bouton-accueil{
+
+    height: 100px;
+    width: 200px;
+
+}
+
+
+
+.titre-principal-accueil{
+
+font-size: 7em;
+
+}
+
+.titre-nom-accueil{
+
+font-size: 3em;
+
+}
+
+.sous-titre-accueil{
+
+font-size: 4em;
+
+}

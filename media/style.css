@@ -1,0 +1,653 @@
+
+
+
+
+
+body{
+
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+
+
+
+    background-color: rgb(235, 235, 235);
+
+}
+            
+
+
+.Generique-Section-flex{
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    background-color: rgba(31, 20, 134, 0.014);
+    border: 1px solid rgba(0, 0, 0, 0.151);
+    
+}
+
+
+.Generique-Espace-contenu{
+
+
+    display: flex;
+    flex-direction: inline;
+    justify-content: center;
+
+    max-width: 1440px;
+
+    gap: 10px;
+
+
+
+    background-color: rgba(25, 0, 255, 0.027);
+    border: 1px solid rgba(0, 0, 0, 0.151);
+    
+}
+
+.Generique-Espace-contenu > *{
+
+    margin:0px;
+    
+    background-color: rgba(25, 0, 255, 0.027);
+    border: 1px solid rgba(0, 0, 0, 0.151);
+
+}
+
+
+
+
+
+#espace-filtres{
+
+    gap: 10px;
+    
+    max-width: 1000px;
+    height: 45px;
+    width: 50%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#slider-filtres{
+
+    gap: 1%;
+    
+    max-width: 1000px;
+
+    width: 100%;
+
+        overflow:hidden;
+        justify-content: flex-start;
+        align-items: center;
+        
+
+}
+
+#slider-filtres:hover{
+
+    gap: 1%;
+    
+    max-width: 1000px;
+
+    width: 100%;
+    overflow-x: auto;
+
+}
+
+#texte-filtre{
+
+    gap: 1%;
+    
+    max-width: 1000px;
+    min-width: 15%;
+
+    display: flex;
+    align-items: center;
+
+
+}
+
+.filtre{
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+min-width: 100px;
+
+height: 30px;
+padding: 0.4%;
+
+
+}
+
+.filtre > img{
+
+
+
+width: auto;
+height: 90%;
+
+
+
+}
+
+.BCP-picto-logiciel{
+
+height: 50px;
+width: 50px;
+
+    background-color: rgba(25, 0, 255, 0.027);
+    border: 1px solid rgba(0, 0, 0, 0.151);
+
+}
+
+.Titre-principal{
+
+
+    font-size: 3em;
+    
+}
+
+
+.case-projet{
+
+
+    position: relative;
+    display: flex;
+    width: 33%;
+
+
+
+
+}
+
+@media (orientation: portrait) {
+
+.case-projet{
+
+
+    position: relative;
+    display: flex;
+    width: 49%;
+
+
+
+
+}
+
+#espace-filtres{
+
+    gap: 10px;
+    
+    max-width: 1000px;
+    height: 40px;
+    width: 80%;
+
+
+}
+
+}
+
+#espace-projet{
+
+
+    width: 90vw; /* ! */
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0px;
+
+}
+
+.image-case-projet{
+
+
+
+
+    width: 100%;
+
+
+
+
+
+
+}
+
+.banniere-case-projet{
+    position: absolute;
+    display: flex;
+    flex-direction: inline;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 255, 0.575);
+    width: 100%;
+    align-self: flex-end;
+    height: 20%;
+
+
+}
+
+.BCP-zone-gauche{
+
+}
+
+
+
+.BCP-zone-droite{
+    display: flex;
+    flex-direction: inline;
+    justify-content: flex-end;
+
+    gap: 5%;
+    width: 30%;
+    margin-right: 2%;
+
+}
+
+.BCP-picto-logiciel{
+    
+
+    display: flex;
+    align-items: center;
+    height: fit-content;
+
+}
+
+.BCP-picto-logiciel > img{
+
+    padding: 10%;
+    background-color: rgb(42, 43, 44);
+    width: 100%;
+
+    
+}
+
+/***************************************** EX-1 **************************/
+#color-1 {
+    color:blue;
+}
+
+#color-2 {
+    color:rgb(255, 0, 0);
+}
+
+#color-3 {
+    color:#00ff00;
+}
+
+#color-4 {
+    color: hsla(308, 78%, 56%, 0.445);
+}
+
+/***************************************** EX-2 **************************/
+#ex-2 > div{
+    display:block;
+}
+
+/***************************************** EX-3 **************************/
+#ex-3 > div{
+    display:inline;
+}
+
+/***************************************** EX-4 **************************/
+#ex-4 > div{
+    display:inline-block;
+}
+
+/***************************************** EX-8 **************************/
+#ex-8 > div{
+    display:none;
+}
+
+
+
+.dotted_area{
+    position: relative;
+
+    background-color: rgb(223, 223, 223);
+    border-color: rgb(196, 192, 192);
+    border-radius: 1px;
+    height: 100px;
+    border-style:dashed;
+}
+
+.case-flottante-A{
+    background-color: rgb(255, 0, 0);
+    opacity: 50%;
+    border: 1px solid rgb(209, 208, 208);
+    border-radius: 10px;
+    padding: 10px;
+    width: auto;
+    height: 10px;
+}
+
+
+.case-flottante-B{
+    background-color: rgb(0, 119, 255);
+    opacity: 50%;
+    border: 1px solid rgb(209, 208, 208);
+    border-radius: 10px;
+    padding: 10px;
+    width: fit-content;
+    height: 10px;
+}
+
+/***************************************** EX-9 **************************/
+#ex-9 > div{
+    position: static;
+
+
+    top: 10px; /* innutile */
+    left: 10px; /* innutile */
+}
+
+/***************************************** EX-10 **************************/
+#ex-10 > div{
+    position: relative;
+
+
+    top: 10px;
+    left: 10px;
+}
+
+/***************************************** EX-11 **************************/
+#ex-11 > div{
+    position:absolute;
+
+    top: 10px;
+    left: 10px;
+
+}
+
+/***************************************** EX-12 **************************/
+#ex-12 > div{
+    position: fixed;
+
+
+    top: 10px;
+    left: 10px;
+}
+
+/***************************************** EX-13 **************************/
+#ex-13 > div{
+    position: sticky;
+
+
+    top: 10px;/* left: 10px;    croche verticalement */
+    /* left: 10px;              croche horizontallement */
+}
+
+/***************************************** EX-14 **************************/
+#marge-1 {
+  padding: 0px;
+  border: 0px solid;
+  margin: 30px;
+
+
+  background-color: white;
+}
+
+#marge-2 {
+  padding: 0px;
+  border: 2px solid;
+  margin: 0px;
+
+  background-color: white;
+}
+
+#marge-3 {
+  padding: 10px;
+  border: 0px solid;
+  margin: 0px;
+
+  background-color: white;
+}
+
+#marge-4 {
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 50%;
+    border-top: 5px dashed red;
+    border-right: 5px double blue;
+    border-bottom: 5px dotted green;
+    border-left: 5px solid orange;
+    margin: 10px;
+
+    background-color: white;
+}
+
+/***************************************** EX-15 **************************/
+#taille-1 {
+    width: 10px;
+    height: 10px;
+    font-size: 10px;
+    margin: 0px;
+}
+
+#taille-2 {
+    width: 50%;
+    height: 50%;
+    font-size: 50%;
+
+    margin: 0px;
+    padding: 0px;
+}
+
+#taille-3 {
+    width: 1rem;
+    height: 1rem;
+    font-size: 1rem;
+}
+
+#taille-4 {
+    width: 1em;
+    height: 1em;
+    font-size: 1em;
+}
+
+#taille-5 {
+    width: 1vw;
+    height: 1vw;
+    font-size: 1vw;
+}
+
+#taille-6 {
+    width: 2vh;
+    height: 2vh;
+    font-size: 2vh;
+}
+
+/* 
+
+    border-radius: 10px;
+    border-color: aqua;
+    border-type: 
+    margin: 25px 30px 50px 0;
+
+
+*/
+
+
+/***************************************** EX-16 **************************/
+
+/***************************************** EX-17 **************************/
+
+#text-1 {
+	font-family: "Arial";
+}
+#text-2 {
+	font-family: "Lucida Console";
+}
+#text-3 {
+	font-family: "Helvetica";
+}
+#text-4 {
+	font-family: "Courier";
+}
+#text-5 {
+	font-family: "sans-serif";
+}
+#text-6 {
+	font-family: "monospace";
+}
+
+#text-7 {
+	font-family: "Helvetica Neue";
+}
+#text-8 {
+	font-family: "serif";
+}
+#text-9 {
+	font-family: "Courier New";
+}
+#text-10 {
+	font-family: "Times";
+}
+#text-11 {
+	font-family: "Times New Roman";
+}
+#text-12 {
+	font-family: "Lucida Handwriting";
+}
+#text-13 {
+	font-family: "Brush Script MT";
+}
+#text-14 {
+	font-family: "Monaco";
+}
+#text-15 {
+	font-family: "Verdana";
+}
+#text-16 {
+	font-family: "Georgia";
+}
+#text-17 {
+	font-family: "Garamond";
+}
+#text-18 {
+	font-family: "Copperplate";
+}
+
+/* Google font */
+#text-19 {
+	font-family: 'Roboto', sans-serif;
+}
+
+/* Modificateurs */
+#text-20 {
+	font-weight: normal  ;
+}
+#text-21 {
+	text-decoration: none;
+}
+#text-22 {
+	font-weight: bold ;
+}
+#text-23 {
+	font-weight: lighter ;
+}
+#text-24 {
+	font-style: italic;
+}
+#text-25 {
+	text-decoration: underline;
+}
+#text-26 {
+	text-decoration: line-through;
+}
+#text-27 {
+	text-transform: uppercase;
+}
+
+/* normal */
+#text-28 {
+	text-align: left  ;
+}
+#text-29 {
+	text-align: center  ;
+}
+#text-30 {
+	text-align: right  ;
+}
+#text-31 {
+	text-align: justify ;
+}
+
+/*
+
+plusieurs polices style "font-family: Arial, Helvetica, sans-serif;"
+permettent de charger des polices de secours en cas d'échec.
+
+*/
+
+
+
+
+
+.element-flottant{
+
+    position:absolute;
+    top:0px;
+    left:2px;
+    opacity: 25%;
+    font-size: 0.7em;
+}
+
+.item {
+    background-color: rgb(255, 255, 255); padding: 10px;border: 1px solid rgb(209, 208, 208);border-radius: 10px;
+}
+
+/***************************************** EX-18 **************************/
+
+
+
+
+
+
+.flex-container {
+  display: flex;
+
+  background-color: rgb(236, 236, 236); padding: 10px;border: 1px solid rgb(209, 208, 208);border-radius: 10px; margin:10px; width: 40vw
+}
+
+.flex-container {
+  display: flex;
+
+  background-color: rgb(236, 236, 236); padding: 10px;border: 1px solid rgb(209, 208, 208);border-radius: 10px; margin:10px; width: 40vw
+}
+
+.flex-container-1 {
+  display: flex;
+    flex-direction: column;
+
+  background-color: rgb(236, 236, 236); padding: 10px;border: 1px solid rgb(209, 208, 208);border-radius: 10px; margin:10px; width: 40vw
+}
+
+.flex-container-2 {
+  display: flex;
+    flex-direction: column;
+
+  background-color: rgb(236, 236, 236); padding: 10px;border: 1px solid rgb(209, 208, 208);border-radius: 10px; margin:10px; width: 40vw
+}
+
+.flex-container-3 {
+  display: flex;
+    flex-direction: column;
+
+  background-color: rgb(236, 236, 236); padding: 10px;border: 1px solid rgb(209, 208, 208);border-radius: 10px; margin:10px; width: 40vw
+}
+
+.flex-container-4 {
+  display: flex;
+    flex-direction: column;
+
+  background-color: rgb(236, 236, 236); padding: 10px;border: 1px solid rgb(209, 208, 208);border-radius: 10px; margin:10px; width: 40vw
+}
