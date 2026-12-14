@@ -29,51 +29,100 @@
 
 
         <header>
-
-
-            <nav class="zone-exemple">
-                <ol>
-                    <a href="Lien.html">Accueil</a>
-                    <a href="Lien.html">Zone</a>
-                    <a href="Lien.html">De</a>
-                    <a href="Lien.html">Navigation libre oú c'est pertinent</a>
-                </ol>
+            <nav>
+                <div>
+                    <img class="logo-site" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                    <a href="Lien.html" class="boutton-nav">Portfolio Dylan Weiss</a>
+                </div>
+                <div class="zone-nav">
+                    <a href="accueil_etml.html" class="boutton-nav">Accueil</a>
+                    <a href="presentation_etml.html" class="boutton-nav">Présentation</a>
+                    <a href="projets_etml.html" class="boutton-nav">Projets</a>
+                    <a href="contact_etml.html" class="boutton-nav">Contact</a>
+                </div>
             </nav>
-
         </header>
+
+
+
+
         <main>
 
-            <section class="section-accueil">
-                <div class="conteneur_texte-accueil">
-                    <h1 class="titre-principal-accueil">Portfolio</h1>
-                    <h2 class="titre-nom-accueil">Dylan Weiss</h2>
-                </div>
-            </section>
+        <div class="Generique-Section-flex" id="espace_banniere"> <!-- Section fond noir, display column -->
+            <div class="Generique-Espace-contenu"> <!-- bloc 1440 px max -->
+                <h1 class="Titre-principal"> <!-- contenu -->
+                    Prendre contact
+                </h1>
+                <img class="banniere" src="../media/images/fond_slide2.png" title="Infobulle" alt="Mon animal de compagnie">
+            </div>
+        </div>
 
-            <section class="section-accueil">
-                <div class="conteneur_texte-accueil">
-                    <h3 class="sous-titre-accueil">Pour me présenter</h3>
-                    <button class="bouton-accueil">Aller</button>
-                </div>
-            </section>
-                
-            <section class="section-accueil">
-                <div class="conteneur_texte-accueil">
-                    <h3 class="sous-titre-accueil">Mes projets</h3>
-                    <button class="bouton-accueil">Aller</button>
-                </div>
-            </section>
+        <hr class="espace-sous-banniere" id="ESB-couleur3">
 
-            <section class="section-accueil">
-                <div class="conteneur_texte-accueil">
-                    <h3 class="sous-titre-accueil">Prendre contact</h3>
-                    <button class="bouton-accueil">Aller</button>
-                </div>
-            </section>
+
+
+
+
+
+
+        <form action="/ma-page-traitement" method="POST" class="Generique-Section-flex"> <!-- Section fond noir, display column -->
             
+            <div id="espace-formulaire">
+                <div class="ligne-formulaire">
+                    <div class="case-formulaire"> <!-- contenu -->
+                                <div class="texte-basique"><a>Nom</a><a class="etoile-formulaire-obligatoire">*</a><br></div>
+                                <input type="text" placeholder="" required>
+                    </div>
+                    <div class="case-formulaire"> <!-- contenu -->
+                                <div class="texte-basique"><a>Prénom</a><a class="etoile-formulaire-obligatoire">*</a><br></div>
+                                <input type="text" placeholder="" required>
+                    </div>
+                </div>
+                <div class="ligne-formulaire"> <!-- bloc 1440 px max -->
+                    <div class="case-formulaire"> <!-- contenu -->
+                                <div class="texte-basique"><a>Moyen de contact</a><a class="etoile-formulaire-obligatoire">*</a><br></div>
+                                <input type="text" placeholder="E-mail, numéro, whatsapp..." required>
+                    </div>
+                    <div class="case-formulaire"> <!-- contenu -->
+                                <a class="texte-basique">Entreprise</a><br>
+                                <input type="text">
+                    </div>
+                </div>
+                <div class="ligne-formulaire"> <!-- bloc 1440 px max -->
+                    <div class="case-formulaire"> <!-- contenu -->
+                                <a class="texte-basique">Message</a><br>
+                                <textarea rows="20"></textarea>
+                    </div>
+                </div>
+                <div class="ligne-formulaire"> <!-- bloc 1440 px max -->
+                    <div class="case-formulaire"> <!-- contenu -->
+                    <hr>
+                    <button type="submit" id="bouton-envoyer">Envoyer ❯</button>
+                    </div>
+                </div>
+            </div>
+            
+
+            <div class="Generique-Espace-contenu"> <!-- bloc 1440 px max -->
+                
+            </div>
+        </form>
+
+
         </main>
         
-        <footer></footer>
+        <footer>
+        <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
+            <div class="Generique-Espace-contenu contenu-footer"> <!-- bloc 1440 px max -->
+                <div class="mention-legales-footer"> <!-- contenu -->
+                            © 2026 Dylan Weiss — Tous droits réservés.
+                </div>
+                <div class="liens-footer"> <!-- contenu -->
+                            🞂 Prendre contact
+                </div>
+            </div>
+        </div>
+        </footer>
 
 
 

@@ -1,0 +1,1001 @@
+<!DOCTYPE html> <!-- TOUJOURS - déclare que c'est un fichier html -->
+<html lang="fr"> <!-- TOUJOURS - défini la langue, notamment pour les traductions -->
+    <head>
+        <title>Titre de la page</title> <!-- TOUJOURS - défini le titre affiché dans le TAB par éxemple -->
+        <meta charset="UTF-8"> <!-- TOUJOURS - défini le language du texte de la page (utf-8 inclu les accens par éxemple) -->
+        <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- BONUS - force à zoomer correctement sur natel, et définir la largeur sur la taille de celui-ci -->
+        <meta name="description" content="Une description de la page..."> <!-- BONUS - Donne une description de la page pour les robots et ce qui est affiché sous le titre dans un moteur de recherche (155-158 caractères optimals et rédaction précise?) -->
+        <meta name="author" content="John Doe"> <!-- BONUS - auteur -->
+        <meta name="copyright" content="© CC BY-NC-SA 4.0"> <!-- BONUS - copyright (peu utilisé) / choisir sa licence "https://creativecommons.org/chooser/" -->
+        <link href="media/image/favicon.png" rel="icon" type="image/png"> <!-- BONUS - icone du site, peut être un .ico ou eventuellement .png ou .svg, toujours en 1:1 et idéalement 144x144 pixels, ou 32x32pixels ecrans hautes résolution -->
+
+        <link rel="stylesheet" href="../media/style.css">
+
+
+        
+        <script>
+
+            document.addEventListener("DOMContentLoaded", function() {
+
+                    var slide = 1 //slide active
+                    var Nb_slides = 5 // nombre de slides totales
+                    var projet = 1 // projet ouvert
+
+                    const bouton_gauche = document.getElementById("bouton-gauche-popup");
+                    const bouton_droite = document.getElementById("bouton-droite-popup");
+
+                    const titre = document.getElementById("popup-titre");
+                    const tag_1 = document.getElementById("popup-tag-1");
+                    const tag_2 = document.getElementById("popup-tag-2");
+                    const tag_3 = document.getElementById("popup-tag-3");
+                    const tag_4 = document.getElementById("popup-tag-4");
+                    const texte = document.getElementById("popup-texte");
+                    const outil_1_img = document.getElementById("outil-1-img");
+                    const outil_2_img = document.getElementById("outil-2-img");
+                    const outil_3_img = document.getElementById("outil-3-img");
+                    const outil_4_img = document.getElementById("outil-4-img");
+                    const outil_5_img = document.getElementById("outil-5-img");
+                    const outil_6_img = document.getElementById("outil-6-img");
+                    const outil_7_img = document.getElementById("outil-7-img");
+                    const outil_8_img = document.getElementById("outil-8-img");
+                    const outil_1_nom = document.getElementById("outil-1-nom");
+                    const outil_2_nom = document.getElementById("outil-2-nom");
+                    const outil_3_nom = document.getElementById("outil-3-nom");
+                    const outil_4_nom = document.getElementById("outil-4-nom");
+                    const outil_5_nom = document.getElementById("outil-5-nom");
+                    const outil_6_nom = document.getElementById("outil-6-nom");
+                    const outil_7_nom = document.getElementById("outil-7-nom");
+                    const outil_8_nom = document.getElementById("outil-8-nom");
+                    const outil_1_utilisation = document.getElementById("outil-1-utilisation");
+                    const outil_2_utilisation = document.getElementById("outil-2-utilisation");
+                    const outil_3_utilisation = document.getElementById("outil-3-utilisation");
+                    const outil_4_utilisation = document.getElementById("outil-4-utilisation");
+                    const outil_5_utilisation = document.getElementById("outil-5-utilisation");
+                    const outil_6_utilisation = document.getElementById("outil-6-utilisation");
+                    const outil_7_utilisation = document.getElementById("outil-7-utilisation");
+                    const outil_8_utilisation = document.getElementById("outil-8-utilisation");
+
+                    const slide_1 = document.getElementById("slide-1");
+                    const slide_2 = document.getElementById("slide-2");
+                    const slide_3 = document.getElementById("slide-3");
+                    const slide_4 = document.getElementById("slide-4");
+                    const slide_5 = document.getElementById("slide-5");
+                    const slide_6 = document.getElementById("slide-6");
+                    const slide_7 = document.getElementById("slide-7");
+                    const slide_8 = document.getElementById("slide-8");
+                    const slide_1_imgA = document.getElementById("slide-1-imga");
+                    const slide_2_imgA = document.getElementById("slide-2-imga");
+                    const slide_3_imgA = document.getElementById("slide-3-imga");
+                    const slide_4_imgA = document.getElementById("slide-4-imga");
+                    const slide_5_imgA = document.getElementById("slide-5-imga");
+                    const slide_6_imgA = document.getElementById("slide-6-imga");
+                    const slide_7_imgA = document.getElementById("slide-7-imga");
+                    const slide_8_imgA = document.getElementById("slide-8-imga");
+                    const slide_1_imgB = document.getElementById("slide-1-imgb");
+                    const slide_2_imgB = document.getElementById("slide-2-imgb");
+                    const slide_3_imgB = document.getElementById("slide-3-imgb");
+                    const slide_4_imgB = document.getElementById("slide-4-imgb");
+                    const slide_5_imgB = document.getElementById("slide-5-imgb");
+                    const slide_6_imgB = document.getElementById("slide-6-imgb");
+                    const slide_7_imgB = document.getElementById("slide-7-imgb");
+                    const slide_8_imgB = document.getElementById("slide-8-imgb");
+
+                    const ligne_progression_1 = document.getElementById("ligne-progression-1");
+                    const ligne_progression_2 = document.getElementById("ligne-progression-2");
+                    const ligne_progression_3 = document.getElementById("ligne-progression-3");
+                    const ligne_progression_4 = document.getElementById("ligne-progression-4");
+                    const ligne_progression_5 = document.getElementById("ligne-progression-5");
+                    const ligne_progression_6 = document.getElementById("ligne-progression-6");
+                    const ligne_progression_7 = document.getElementById("ligne-progression-7");
+                    const ligne_progression_8 = document.getElementById("ligne-progression-8");
+
+                    const interface_fond = document.getElementById("interface-popup-projet");
+
+
+
+                    
+                    //actualise la position des slides
+                    function deplacerSlide(){
+                        if(slide > Nb_slides){
+                            slide=1
+                        }
+                        if(slide <= 0){
+                            slide=Nb_slides
+                        }
+
+                        
+
+                        let slide_pos = (slide*100*-1)+100
+                        document.documentElement.style.setProperty("--slide-left", slide_pos + "%");
+
+                        for(i = 1; i < Nb_slides + 1; i++){
+
+                            console.log("i = " + i + " / slide = " + slide)
+
+                            if(i == slide){
+                            document.getElementById("ligne-progression-" + i).classList.add("ligne-progression-slider-active");
+                            document.getElementById("ligne-progression-" + i).classList.remove("ligne-progression-slider");
+                            }else{
+                            document.getElementById("ligne-progression-" + i).classList.add("ligne-progression-slider");
+                            document.getElementById("ligne-progression-" + i).classList.remove("ligne-progression-slider-active");
+                            }  
+                        }
+                    }
+
+
+
+
+
+  
+
+                    //clic sur le bouton pour passer à la slide précédante
+                    bouton_gauche.addEventListener("click", function() {
+                        slide--
+                        deplacerSlide()
+                    }); 
+
+
+
+                    //clic sur le bouton pour passer à la slide suivante
+                    bouton_droite.addEventListener("click", function() {
+                        slide++
+                        deplacerSlide()
+                    }); 
+
+
+                    //clic sur les boutons du projet, change les slides / couleurs / textes, et actualise la position des slides.
+                    document.getElementById("projet-1").addEventListener("click", function() {
+                        slide = 1
+                        Nb_slides = 1
+                        projet = 1
+
+                        titre.textContent = "Nouveau texte";
+                        tag_1.textContent = "2025";
+                        tag_2.textContent = "Projet de groupe";
+                        tag_3.textContent = "Emploi Lausanne";
+                        tag_4.textContent = "Pas d'utilisation d'IA";
+                        texte.textContent = "Nouveau texte";
+                        outil_1_img.src = "../media/images/icones_skills/test.png";
+                        outil_2_img.src = "../media/images/icones_skills/test.png";
+                        outil_3_img.src = "../media/images/icones_skills/test.png";
+                        outil_4_img.src = "../media/images/icones_skills/test.png";
+                        outil_5_img.src = "../media/images/icones_skills/test.png";
+                        outil_6_img.src = "../media/images/icones_skills/test.png";
+                        outil_7_img.src = "../media/images/icones_skills/test.png";
+                        outil_8_img.src = "../media/images/icones_skills/test.png";
+                        outil_1_img.parentElement.style.display = "flex";
+                        outil_2_img.parentElement.style.display = "flex";
+                        outil_3_img.parentElement.style.display = "flex";
+                        outil_4_img.parentElement.style.display = "flex";
+                        outil_5_img.parentElement.style.display = "flex";
+                        outil_6_img.parentElement.style.display = "flex";
+                        outil_7_img.parentElement.style.display = "flex";
+                        outil_8_img.parentElement.style.display = "flex";
+                        outil_1_nom.textContent = "Nouveau texte";
+                        outil_2_nom.textContent = "Nouveau texte";
+                        outil_3_nom.textContent = "Nouveau texte";
+                        outil_4_nom.textContent = "Nouveau texte";
+                        outil_5_nom.textContent = "Nouveau texte";
+                        outil_6_nom.textContent = "Nouveau texte";
+                        outil_7_nom.textContent = "Nouveau texte";
+                        outil_8_nom.textContent = "Nouveau texte";
+                        outil_1_utilisation.textContent = "●◌◌";
+                        outil_2_utilisation.textContent = "●◌◌";
+                        outil_3_utilisation.textContent = "●◌◌";
+                        outil_4_utilisation.textContent = "●◌◌";
+                        outil_5_utilisation.textContent = "●◌◌";
+                        outil_6_utilisation.textContent = "●◌◌";
+                        outil_7_utilisation.textContent = "●◌◌";
+                        outil_8_utilisation.textContent = "●◌◌";
+                        slide_1_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_2_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_3_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_4_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_5_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_6_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_7_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_8_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_1_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_2_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_3_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_4_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_5_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_6_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_7_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_8_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        interface_fond.style.background = "linear-gradient(311deg,rgba(36, 36, 36, 1) 0%, rgba(26, 26, 26, 1) 20%, rgba(17, 33, 61, 1) 51%)";
+                        
+                        deplacerSlide()
+                        apparaitrePopup()
+                    });
+                    document.getElementById("projet-2").addEventListener("click", function() {
+                        slide = 1
+                        Nb_slides = 3
+                        projet = 2
+
+                        titre.textContent = "Nouveau texte";
+                        tag_1.textContent = "Nouveau texte";
+                        tag_2.textContent = "Nouveau texte";
+                        tag_3.textContent = "Nouveau texte";
+                        tag_4.textContent = "Nouveau texte";
+                        texte.textContent = "Nouveau texte";
+                        outil_1_img.src = "../media/images/icones_skills/test.png";
+                        outil_2_img.src = "../media/images/icones_skills/test.png";
+                        outil_3_img.src = "../media/images/icones_skills/test.png";
+                        outil_4_img.src = "../media/images/icones_skills/test.png";
+                        outil_5_img.src = "../media/images/icones_skills/test.png";
+                        outil_6_img.src = "../media/images/icones_skills/test.png";
+                        outil_7_img.src = "../media/images/icones_skills/test.png";
+                        outil_8_img.src = "../media/images/icones_skills/test.png";
+                        outil_1_img.parentElement.style.display = "flex";
+                        outil_2_img.parentElement.style.display = "flex";
+                        outil_3_img.parentElement.style.display = "flex";
+                        outil_4_img.parentElement.style.display = "flex";
+                        outil_5_img.parentElement.style.display = "flex";
+                        outil_6_img.parentElement.style.display = "flex";
+                        outil_7_img.parentElement.style.display = "flex";
+                        outil_8_img.parentElement.style.display = "flex";
+                        outil_1_nom.textContent = "Nouveau texte";
+                        outil_2_nom.textContent = "Nouveau texte";
+                        outil_3_nom.textContent = "Nouveau texte";
+                        outil_4_nom.textContent = "Nouveau texte";
+                        outil_5_nom.textContent = "Nouveau texte";
+                        outil_6_nom.textContent = "Nouveau texte";
+                        outil_7_nom.textContent = "Nouveau texte";
+                        outil_8_nom.textContent = "Nouveau texte";
+                        outil_1_utilisation.textContent = "●◌◌";
+                        outil_2_utilisation.textContent = "●◌◌";
+                        outil_3_utilisation.textContent = "●◌◌";
+                        outil_4_utilisation.textContent = "●◌◌";
+                        outil_5_utilisation.textContent = "●◌◌";
+                        outil_6_utilisation.textContent = "●◌◌";
+                        outil_7_utilisation.textContent = "●◌◌";
+                        outil_8_utilisation.textContent = "●◌◌";
+                        slide_1_imgA.src = "../media/images/slides_projets/projet_2/1.png";
+                        slide_2_imgA.src = "../media/images/slides_projets/projet_2/2.png";
+                        slide_3_imgA.src = "../media/images/slides_projets/projet_2/3.png";
+                        slide_4_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_5_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_6_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_7_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_8_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_1_imgB.src = "../media/images/slides_projets/projet_2/1.png";
+                        slide_2_imgB.src = "../media/images/slides_projets/projet_2/2.png";
+                        slide_3_imgB.src = "../media/images/slides_projets/projet_2/3.png";
+                        slide_4_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_5_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_6_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_7_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_8_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        interface_fond.style.background = "linear-gradient(311deg,rgba(36, 36, 36, 1) 0%, rgba(26, 26, 26, 1) 20%, rgba(17, 33, 61, 1) 51%)";
+
+                        deplacerSlide()
+                        apparaitrePopup()
+                    });
+                    document.getElementById("projet-3").addEventListener("click", function() {
+                        slide = 1
+                        Nb_slides = 1
+                        projet = 3
+
+                        titre.textContent = "Nouveau texte";
+                        tag_1.textContent = "Nouveau texte";
+                        tag_2.textContent = "Nouveau texte";
+                        tag_3.textContent = "Nouveau texte";
+                        tag_4.textContent = "Nouveau texte";
+                        texte.textContent = "Nouveau texte";
+                        outil_1_img.src = "../media/images/icones_skills/test.png";
+                        outil_2_img.src = "../media/images/icones_skills/test.png";
+                        outil_3_img.src = "../media/images/icones_skills/test.png";
+                        outil_4_img.src = "../media/images/icones_skills/test.png";
+                        outil_5_img.src = "../media/images/icones_skills/test.png";
+                        outil_6_img.src = "../media/images/icones_skills/test.png";
+                        outil_7_img.src = "../media/images/icones_skills/test.png";
+                        outil_8_img.src = "../media/images/icones_skills/test.png";
+                        outil_1_img.parentElement.style.display = "flex";
+                        outil_2_img.parentElement.style.display = "flex";
+                        outil_3_img.parentElement.style.display = "flex";
+                        outil_4_img.parentElement.style.display = "flex";
+                        outil_5_img.parentElement.style.display = "flex";
+                        outil_6_img.parentElement.style.display = "flex";
+                        outil_7_img.parentElement.style.display = "flex";
+                        outil_8_img.parentElement.style.display = "flex";
+                        outil_1_nom.textContent = "Nouveau texte";
+                        outil_2_nom.textContent = "Nouveau texte";
+                        outil_3_nom.textContent = "Nouveau texte";
+                        outil_4_nom.textContent = "Nouveau texte";
+                        outil_5_nom.textContent = "Nouveau texte";
+                        outil_6_nom.textContent = "Nouveau texte";
+                        outil_7_nom.textContent = "Nouveau texte";
+                        outil_8_nom.textContent = "Nouveau texte";
+                        outil_1_utilisation.textContent = "●◌◌";
+                        outil_2_utilisation.textContent = "●◌◌";
+                        outil_3_utilisation.textContent = "●◌◌";
+                        outil_4_utilisation.textContent = "●◌◌";
+                        outil_5_utilisation.textContent = "●◌◌";
+                        outil_6_utilisation.textContent = "●◌◌";
+                        outil_7_utilisation.textContent = "●◌◌";
+                        outil_8_utilisation.textContent = "●◌◌";
+                        slide_1_imgA.src = "../media/images/slides_projets/projet_3/1.png";
+                        slide_2_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_3_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_4_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_5_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_6_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_7_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_8_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_1_imgB.src = "../media/images/slides_projets/projet_3/1.png";
+                        slide_2_imgB.src = "../media/images/slides_projets/projet_3/2.png";
+                        slide_3_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_4_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_5_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_6_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_7_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_8_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        interface_fond.style.background = "linear-gradient(311deg,rgba(36, 36, 36, 1) 0%, rgba(26, 26, 26, 1) 20%, rgba(17, 33, 61, 1) 51%)";
+
+                        deplacerSlide()
+                        apparaitrePopup()
+                    });
+                    document.getElementById("projet-4").addEventListener("click", function() {
+                        slide = 1
+                        Nb_slides = 6
+                        projet = 4
+
+                        titre.textContent = "Nouveau texte";
+                        tag_1.textContent = "Nouveau texte";
+                        tag_2.textContent = "Nouveau texte";
+                        tag_3.textContent = "Nouveau texte";
+                        tag_4.textContent = "Nouveau texte";
+                        texte.textContent = "Nouveau texte";
+                        outil_1_img.src = "../media/images/icones_skills/test.png";
+                        outil_2_img.src = "../media/images/icones_skills/test.png";
+                        outil_3_img.src = "../media/images/icones_skills/test.png";
+                        outil_4_img.src = "../media/images/icones_skills/test.png";
+                        outil_5_img.src = "../media/images/icones_skills/test.png";
+                        outil_6_img.src = "../media/images/icones_skills/test.png";
+                        outil_7_img.src = "../media/images/icones_skills/test.png";
+                        outil_8_img.src = "../media/images/icones_skills/test.png";
+                        outil_1_img.parentElement.style.display = "flex";
+                        outil_2_img.parentElement.style.display = "flex";
+                        outil_3_img.parentElement.style.display = "flex";
+                        outil_4_img.parentElement.style.display = "flex";
+                        outil_5_img.parentElement.style.display = "flex";
+                        outil_6_img.parentElement.style.display = "flex";
+                        outil_7_img.parentElement.style.display = "flex";
+                        outil_8_img.parentElement.style.display = "flex";
+                        outil_1_nom.textContent = "Nouveau texte";
+                        outil_2_nom.textContent = "Nouveau texte";
+                        outil_3_nom.textContent = "Nouveau texte";
+                        outil_4_nom.textContent = "Nouveau texte";
+                        outil_5_nom.textContent = "Nouveau texte";
+                        outil_6_nom.textContent = "Nouveau texte";
+                        outil_7_nom.textContent = "Nouveau texte";
+                        outil_8_nom.textContent = "Nouveau texte";
+                        outil_1_utilisation.textContent = "●◌◌";
+                        outil_2_utilisation.textContent = "●◌◌";
+                        outil_3_utilisation.textContent = "●◌◌";
+                        outil_4_utilisation.textContent = "●◌◌";
+                        outil_5_utilisation.textContent = "●◌◌";
+                        outil_6_utilisation.textContent = "●◌◌";
+                        outil_7_utilisation.textContent = "●◌◌";
+                        outil_8_utilisation.textContent = "●◌◌";
+                        slide_1_imgA.src = "../media/images/slides_projets/projet_4/1.png";
+                        slide_2_imgA.src = "../media/images/slides_projets/projet_4/2.png";
+                        slide_3_imgA.src = "../media/images/slides_projets/projet_4/3.png";
+                        slide_4_imgA.src = "../media/images/slides_projets/projet_4/4.png";
+                        slide_5_imgA.src = "../media/images/slides_projets/projet_4/5.png";
+                        slide_6_imgA.src = "../media/images/slides_projets/projet_4/6.png";
+                        slide_7_imgA.src = "../media/images/slides_projets/projet_4/7.png";
+                        slide_8_imgA.src = "../media/images/slides_projets/projet_4/8.png";
+                        slide_1_imgB.src = "../media/images/slides_projets/projet_4/1.png";
+                        slide_2_imgB.src = "../media/images/slides_projets/projet_4/2.png";
+                        slide_3_imgB.src = "../media/images/slides_projets/projet_4/3.png";
+                        slide_4_imgB.src = "../media/images/slides_projets/projet_4/4.png";
+                        slide_5_imgB.src = "../media/images/slides_projets/projet_4/5.png";
+                        slide_6_imgB.src = "../media/images/slides_projets/projet_4/6.png";
+                        slide_7_imgB.src = "../media/images/slides_projets/projet_4/7.png";
+                        slide_8_imgB.src = "../media/images/slides_projets/projet_4/8.png";
+                        interface_fond.style.background = "linear-gradient(311deg,rgba(36, 36, 36, 1) 0%, rgba(26, 26, 26, 1) 20%, rgba(17, 33, 61, 1) 51%)";
+
+                        deplacerSlide()
+                        apparaitrePopup()
+                    });
+                    document.getElementById("projet-5").addEventListener("click", function() {
+                        slide = 1
+                        Nb_slides = 7
+                        projet = 5
+
+                        titre.textContent = "Nouveau texte";
+                        tag_1.textContent = "Nouveau texte";
+                        tag_2.textContent = "Nouveau texte";
+                        tag_3.textContent = "Nouveau texte";
+                        tag_4.textContent = "Nouveau texte";
+                        texte.textContent = "Nouveau texte";
+                        outil_1_img.src = "../media/images/icones_skills/test.png";
+                        outil_2_img.src = "../media/images/icones_skills/test.png";
+                        outil_3_img.src = "../media/images/icones_skills/test.png";
+                        outil_4_img.src = "../media/images/icones_skills/test.png";
+                        outil_5_img.src = "../media/images/icones_skills/test.png";
+                        outil_6_img.src = "../media/images/icones_skills/test.png";
+                        outil_7_img.src = "../media/images/icones_skills/test.png";
+                        outil_8_img.src = "../media/images/icones_skills/test.png";
+                        outil_1_img.parentElement.style.display = "flex";
+                        outil_2_img.parentElement.style.display = "flex";
+                        outil_3_img.parentElement.style.display = "flex";
+                        outil_4_img.parentElement.style.display = "flex";
+                        outil_5_img.parentElement.style.display = "flex";
+                        outil_6_img.parentElement.style.display = "flex";
+                        outil_7_img.parentElement.style.display = "flex";
+                        outil_8_img.parentElement.style.display = "flex";
+                        outil_1_nom.textContent = "Nouveau texte";
+                        outil_2_nom.textContent = "Nouveau texte";
+                        outil_3_nom.textContent = "Nouveau texte";
+                        outil_4_nom.textContent = "Nouveau texte";
+                        outil_5_nom.textContent = "Nouveau texte";
+                        outil_6_nom.textContent = "Nouveau texte";
+                        outil_7_nom.textContent = "Nouveau texte";
+                        outil_8_nom.textContent = "Nouveau texte";
+                        outil_1_utilisation.textContent = "●◌◌";
+                        outil_2_utilisation.textContent = "●◌◌";
+                        outil_3_utilisation.textContent = "●◌◌";
+                        outil_4_utilisation.textContent = "●◌◌";
+                        outil_5_utilisation.textContent = "●◌◌";
+                        outil_6_utilisation.textContent = "●◌◌";
+                        outil_7_utilisation.textContent = "●◌◌";
+                        outil_8_utilisation.textContent = "●◌◌";
+                        slide_1_imgA.src = "../media/images/slides_projets/projet_5/1.png";
+                        slide_2_imgA.src = "../media/images/slides_projets/projet_5/2.png";
+                        slide_3_imgA.src = "../media/images/slides_projets/projet_5/3.png";
+                        slide_4_imgA.src = "../media/images/slides_projets/projet_5/4.png";
+                        slide_5_imgA.src = "../media/images/slides_projets/projet_5/5.png";
+                        slide_6_imgA.src = "../media/images/slides_projets/projet_5/6.png";
+                        slide_7_imgA.src = "../media/images/slides_projets/projet_5/7.png";
+                        slide_8_imgA.src = "../media/images/slides_projets/projet_5/7.png";
+                        slide_1_imgB.src = "../media/images/slides_projets/projet_5/1.png";
+                        slide_2_imgB.src = "../media/images/slides_projets/projet_5/2.png";
+                        slide_3_imgB.src = "../media/images/slides_projets/projet_5/3.png";
+                        slide_4_imgB.src = "../media/images/slides_projets/projet_5/4.png";
+                        slide_5_imgB.src = "../media/images/slides_projets/projet_5/5.png";
+                        slide_6_imgB.src = "../media/images/slides_projets/projet_5/6.png";
+                        slide_7_imgB.src = "../media/images/slides_projets/projet_5/7.png";
+                        slide_8_imgB.src = "../media/images/slides_projets/projet_5/7.png";
+                        interface_fond.style.background = "linear-gradient(311deg,rgba(36, 36, 36, 1) 0%, rgba(26, 26, 26, 1) 20%, rgba(17, 33, 61, 1) 51%)";
+
+                        deplacerSlide()
+                        apparaitrePopup()
+                    });
+                    document.getElementById("projet-6").addEventListener("click", function() {
+                        slide = 1
+                        Nb_slides = 8
+                        projet = 6
+
+                        titre.textContent = "Nouveau texte";
+                        tag_1.textContent = "Nouveau texte";
+                        tag_2.textContent = "Nouveau texte";
+                        tag_3.textContent = "Nouveau texte";
+                        tag_4.textContent = "Nouveau texte";
+                        texte.textContent = "Nouveau texte";
+                        outil_1_img.src = "../media/images/icones_skills/test.png";
+                        outil_2_img.src = "../media/images/icones_skills/test.png";
+                        outil_3_img.src = "../media/images/icones_skills/test.png";
+                        outil_4_img.src = "../media/images/icones_skills/test.png";
+                        outil_5_img.src = "../media/images/icones_skills/test.png";
+                        outil_6_img.src = "../media/images/icones_skills/test.png";
+                        outil_7_img.src = "../media/images/icones_skills/test.png";
+                        outil_8_img.src = "../media/images/icones_skills/test.png";
+                        outil_1_img.parentElement.style.display = "flex";
+                        outil_2_img.parentElement.style.display = "flex";
+                        outil_3_img.parentElement.style.display = "flex";
+                        outil_4_img.parentElement.style.display = "flex";
+                        outil_5_img.parentElement.style.display = "flex";
+                        outil_6_img.parentElement.style.display = "flex";
+                        outil_7_img.parentElement.style.display = "flex";
+                        outil_8_img.parentElement.style.display = "flex";
+                        outil_1_nom.textContent = "Nouveau texte";
+                        outil_2_nom.textContent = "Nouveau texte";
+                        outil_3_nom.textContent = "Nouveau texte";
+                        outil_4_nom.textContent = "Nouveau texte";
+                        outil_5_nom.textContent = "Nouveau texte";
+                        outil_6_nom.textContent = "Nouveau texte";
+                        outil_7_nom.textContent = "Nouveau texte";
+                        outil_8_nom.textContent = "Nouveau texte";
+                        outil_1_utilisation.textContent = "●◌◌";
+                        outil_2_utilisation.textContent = "●◌◌";
+                        outil_3_utilisation.textContent = "●◌◌";
+                        outil_4_utilisation.textContent = "●◌◌";
+                        outil_5_utilisation.textContent = "●◌◌";
+                        outil_6_utilisation.textContent = "●◌◌";
+                        outil_7_utilisation.textContent = "●◌◌";
+                        outil_8_utilisation.textContent = "●◌◌";
+                        slide_1_imgA.src = "../media/images/slides_projets/projet_6/1.png";
+                        slide_2_imgA.src = "../media/images/slides_projets/projet_6/2.png";
+                        slide_3_imgA.src = "../media/images/slides_projets/projet_6/3.png";
+                        slide_4_imgA.src = "../media/images/slides_projets/projet_6/4.png";
+                        slide_5_imgA.src = "../media/images/slides_projets/projet_6/5.png";
+                        slide_6_imgA.src = "../media/images/slides_projets/projet_6/6.png";
+                        slide_7_imgA.src = "../media/images/slides_projets/projet_6/7.png";
+                        slide_8_imgA.src = "../media/images/slides_projets/projet_6/8.png";
+                        slide_1_imgB.src = "../media/images/slides_projets/projet_6/1.png";
+                        slide_2_imgB.src = "../media/images/slides_projets/projet_6/2.png";
+                        slide_3_imgB.src = "../media/images/slides_projets/projet_6/3.png";
+                        slide_4_imgB.src = "../media/images/slides_projets/projet_6/4.png";
+                        slide_5_imgB.src = "../media/images/slides_projets/projet_6/5.png";
+                        slide_6_imgB.src = "../media/images/slides_projets/projet_6/6.png";
+                        slide_7_imgB.src = "../media/images/slides_projets/projet_6/7.png";
+                        slide_8_imgB.src = "../media/images/slides_projets/projet_6/8.png";
+                        interface_fond.style.background = "linear-gradient(311deg,rgba(36, 36, 36, 1) 0%, rgba(26, 26, 26, 1) 20%, rgba(17, 33, 61, 1) 51%)";
+
+                        deplacerSlide()
+                        apparaitrePopup()
+                    });
+                    document.getElementById("projet-7").addEventListener("click", function() {
+                        slide = 1
+                        Nb_slides = 4
+                        projet = 7
+
+                        titre.textContent = "Nouveau texte";
+                        tag_1.textContent = "Nouveau texte";
+                        tag_2.textContent = "Nouveau texte";
+                        tag_3.textContent = "Nouveau texte";
+                        tag_4.textContent = "Nouveau texte";
+                        texte.textContent = "22 janvier 2001 : test tqweinweiurnweirunwe irnweuirnweirnweuirnweirnweirnweu";
+                        outil_1_img.src = "../media/images/icones_skills/test.png";
+                        outil_2_img.src = "../media/images/icones_skills/test.png";
+                        outil_3_img.src = "../media/images/icones_skills/test.png";
+                        outil_4_img.src = "../media/images/icones_skills/test.png";
+                        outil_5_img.src = "../media/images/icones_skills/test.png";
+                        outil_6_img.src = "../media/images/icones_skills/test.png";
+                        outil_7_img.src = "../media/images/icones_skills/test.png";
+                        outil_8_img.src = "../media/images/icones_skills/test.png";
+                        outil_1_img.parentElement.style.display = "flex";
+                        outil_2_img.parentElement.style.display = "flex";
+                        outil_3_img.parentElement.style.display = "flex";
+                        outil_4_img.parentElement.style.display = "flex";
+                        outil_5_img.parentElement.style.display = "flex";
+                        outil_6_img.parentElement.style.display = "flex";
+                        outil_7_img.parentElement.style.display = "flex";
+                        outil_8_img.parentElement.style.display = "flex";
+                        outil_1_nom.textContent = "Nouveau texte";
+                        outil_2_nom.textContent = "Nouveau texte";
+                        outil_3_nom.textContent = "Nouveau texte";
+                        outil_4_nom.textContent = "Nouveau texte";
+                        outil_5_nom.textContent = "Nouveau texte";
+                        outil_6_nom.textContent = "Nouveau texte";
+                        outil_7_nom.textContent = "Nouveau texte";
+                        outil_8_nom.textContent = "Nouveau texte";
+                        outil_1_utilisation.textContent = "●◌◌";
+                        outil_2_utilisation.textContent = "●◌◌";
+                        outil_3_utilisation.textContent = "●◌◌";
+                        outil_4_utilisation.textContent = "●◌◌";
+                        outil_5_utilisation.textContent = "●◌◌";
+                        outil_6_utilisation.textContent = "●◌◌";
+                        outil_7_utilisation.textContent = "●◌◌";
+                        outil_8_utilisation.textContent = "●◌◌";
+                        slide_1_imgA.src = "../media/images/slides_projets/projet_7/1.png";
+                        slide_2_imgA.src = "../media/images/slides_projets/projet_7/2.png";
+                        slide_3_imgA.src = "../media/images/slides_projets/projet_7/3.png";
+                        slide_4_imgA.src = "../media/images/slides_projets/projet_7/4.png";
+                        slide_5_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_6_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_7_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_8_imgA.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_1_imgB.src = "../media/images/slides_projets/projet_7/1.png";
+                        slide_2_imgB.src = "../media/images/slides_projets/projet_7/2.png";
+                        slide_3_imgB.src = "../media/images/slides_projets/projet_7/3.png";
+                        slide_4_imgB.src = "../media/images/slides_projets/projet_7/4.png";
+                        slide_5_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_6_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_7_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        slide_8_imgB.src = "../media/images/slides_projets/projet_1/1.png";
+                        interface_fond.style.background = "linear-gradient(311deg,rgba(36, 36, 36, 1) 0%, rgba(26, 26, 26, 1) 20%, rgba(17, 33, 61, 1) 51%)";
+
+                        deplacerSlide()
+                        apparaitrePopup()
+                    });
+
+                    //clic sur le bouton "quitter la popup"
+                    document.getElementById("exit-popup").addEventListener("click", function() {
+                        disparaitrePopup()
+                    });
+
+
+
+                    //fait apparaître la popup et fait apparaître plus ou moins de lignes de progression selon le nombre de slide
+                    function apparaitrePopup(){
+
+                        for(i = 1; i < 9; i++){
+
+                            console.log("i = " + i + " / slide = " + slide)
+
+                            if(i <= Nb_slides){
+                            document.getElementById("ligne-progression-" + i).classList.remove("ligne-progression-slider-invisible");
+                            }else{
+                            document.getElementById("ligne-progression-" + i).classList.add("ligne-progression-slider-invisible");
+                            }  
+                        }
+
+                        document.getElementById("interface-popup-projet").classList.remove("interface-popup-projet-invisible");
+                        document.getElementById("zone-popup-projet").classList.remove("zone-popup-projet-invisible");
+
+                    }
+
+                    //fait disparaître la popup
+                    function disparaitrePopup(){
+
+                        document.getElementById("interface-popup-projet").classList.add("interface-popup-projet-invisible");
+                        document.getElementById("zone-popup-projet").classList.add("zone-popup-projet-invisible");
+                        deplacerSlide()
+                    }
+
+            })
+
+        </script>
+
+    </head>
+    <body>
+
+
+
+        <header>
+            <nav>
+                <div>
+                    <img class="logo-site" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                    <a href="Lien.html" class="boutton-nav">Portfolio Dylan Weiss</a>
+                </div>
+                <div class="zone-nav">
+                    <a href="accueil_etml.html" class="boutton-nav">Accueil</a>
+                    <a href="presentation_etml.html" class="boutton-nav">Présentation</a>
+                    <a href="projets_etml.html" class="boutton-nav">Projets</a>
+                    <a href="contact_etml.html" class="boutton-nav">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+        
+
+<main>
+        <div class="Generique-Section-flex" id="espace_banniere"> <!-- Section fond noir, display column -->
+            <div class="Generique-Espace-contenu"> <!-- bloc 1440 px max -->
+                <h1 class="Titre-principal"> <!-- contenu -->
+                    Projets
+                </h1>
+                <img class="banniere" src="../media/images/fond_slide3.png" title="Infobulle" alt="Mon animal de compagnie">
+            </div>
+        </div>
+
+        <hr class="espace-sous-banniere" id="ESB-couleur2">
+
+        <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
+            <div class="Generique-Espace-contenu" id="espace-filtres"> <!-- bloc 1440 px max -->
+
+                <a id="texte-filtre">Filtres : </a>
+
+                <div class="Generique-Espace-contenu" id="slider-filtres"> <!-- bloc 1440 px max -->
+                    <div class="filtre">
+                        <img src="../media/images/code.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>Développement</a>
+                    </div>
+                    <div class="filtre">
+                        <img src="../media/images/video-play.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>Design</a>
+                    </div>
+                    <div class="filtre">
+                        <img src="../media/images/Pinceau.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>Graphisme</a>
+                    </div>
+                    <div class="filtre">
+                        <img src="../media/images/icones_skills/logoPhotoshop.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>Photoshop</a>
+                    </div>
+                    <div class="filtre">
+                        <img src="../media/images/icones_skills/logoAfterEffect.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>After Effects</a>
+                    </div>
+                    <div class="filtre">
+                        <img src="../media/images/icones_skills/logoIllustrator.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>Illustrator</a>
+                    </div>
+                    <div class="filtre">
+                        <img src="../media/images/icones_skills/javascript.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>Java Script</a>
+                    </div>
+                    <div class="filtre">
+                        <img src="../media/images/icones_skills/logoPremiere.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>Premiere Pro</a>
+                    </div>
+                    <div class="filtre">
+                        <img src="../media/images/icones_skills/logoBlender.png" title="Infobulle" alt="Mon animal de compagnie">
+                        <a>Blender</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
+            <div class="Generique-Espace-contenu" id="espace-projet"> <!-- bloc 1440 px max -->
+                <div class="case-projet" id="projet-1"> <!-- contenu -->
+                    <div class="banniere-case-projet"> <!-- contenu -->
+                        <div class="BCP-zone-gauche"> <!-- contenu -->
+                            <a>UJGDV Téléthon 2022</a>
+                        </div>
+                        <div class="BCP-zone-droite"> <!-- contenu -->
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoIllustrator.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+
+                        </div>
+                    </div>
+                    <img src="../media/images/slides_projets/projet_1/0.png" title="Infobulle" alt="Mon animal de compagnie" class="image-case-projet">
+                </div>
+                <div class="case-projet" id="projet-2"> <!-- contenu -->
+                    <div class="banniere-case-projet"> <!-- contenu -->
+                        <div class="BCP-zone-gauche"> <!-- contenu -->
+                            <a>Projecteur 3D</a>
+                        </div>
+                        <div class="BCP-zone-droite"> <!-- contenu -->
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoBlender.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <img src="../media/images/slides_projets/projet_2/0.png" title="Infobulle" alt="Mon animal de compagnie" class="image-case-projet">
+                </div>
+                <div class="case-projet" id="projet-3"> <!-- contenu -->
+                    <div class="banniere-case-projet"> <!-- contenu -->
+                        <div class="BCP-zone-gauche"> <!-- contenu -->
+                            <a>Animations vidéos DGEM</a>
+                        </div>
+                        <div class="BCP-zone-droite"> <!-- contenu -->
+                            
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoAfterEffect.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoPhotoshop.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                        </div>
+                    </div>
+                    <img src="../media/images/slides_projets/projet_3/0.png" title="Infobulle" alt="Mon animal de compagnie" class="image-case-projet">
+                </div>
+                <div class="case-projet" id="projet-4"> <!-- contenu -->
+                    <div class="banniere-case-projet"> <!-- contenu -->
+                        <div class="BCP-zone-gauche"> <!-- contenu -->
+                            <a>Site Portfolio V2</a>
+                        </div>
+                        <div class="BCP-zone-droite"> <!-- contenu -->
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/html js css.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoPhotoshop.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoBlender.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                        </div>
+                    </div>
+                    <img src="../media/images/slides_projets/projet_4/0.png" title="Infobulle" alt="Mon animal de compagnie" class="image-case-projet">
+                </div>
+                <div class="case-projet" id="projet-5"> <!-- contenu -->
+                    <div class="banniere-case-projet"> <!-- contenu -->
+                        <div class="BCP-zone-gauche"> <!-- contenu -->
+                            <a>Site Portfolio V1</a>
+                        </div>
+                        <div class="BCP-zone-droite"> <!-- contenu -->
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/html js css.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoPhotoshop.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoBlender.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                        </div>
+                    </div>
+                    <img src="../media/images/slides_projets/projet_5/0.png" title="Infobulle" alt="Mon animal de compagnie" class="image-case-projet">
+                </div>
+                <div class="case-projet" id="projet-6"> <!-- contenu -->
+                    <div class="banniere-case-projet"> <!-- contenu -->
+                        <div class="BCP-zone-gauche"> <!-- contenu -->
+                            <a>Thyon 2000</a>
+                        </div>
+                        <div class="BCP-zone-droite"> <!-- contenu -->
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoBlender.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoPhotoshop.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/javascript.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                        </div>
+                    </div>
+                    <img src="../media/images/slides_projets/projet_6/0.png" title="Infobulle" alt="Mon animal de compagnie" class="image-case-projet">
+                </div>
+                <div class="case-projet" id="projet-7"> <!-- contenu -->
+                    <div class="banniere-case-projet"> <!-- contenu -->
+                        <div class="BCP-zone-gauche"> <!-- contenu -->
+                            <a>L'univers de Pat</a>
+                        </div>
+                        <div class="BCP-zone-droite"> <!-- contenu -->
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoBlender.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoAfterEffect.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                            <div class="BCP-picto-logiciel"> <!-- contenu -->
+                                <img src="../media/images/icones_skills/logoPhotoshop.png" title="Infobulle" alt="Mon animal de compagnie">
+                            </div>
+                        </div>
+                    </div>
+                    <img src="../media/images/slides_projets/projet_7/0.png" title="Infobulle" alt="Mon animal de compagnie" class="image-case-projet">
+                </div>
+            </div>
+        </div>
+
+
+        <div class="zone-popup-projet-invisible" id="zone-popup-projet">
+
+            <div class="interface-popup-projet-invisible" id="interface-popup-projet">
+
+                <div class="popup-partie-gauche">
+                    
+                    <div class="popup-slide">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup" id="slide-1-imga">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup-arriereplan" id="slide-1-imgb">
+                    </div>
+
+                    <div class="popup-slide">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup" id="slide-2-imga">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup-arriereplan" id="slide-2-imgb">
+                    </div>
+
+                    <div class="popup-slide">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup" id="slide-3-imga">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup-arriereplan" id="slide-3-imgb">
+                    </div>
+
+                    <div class="popup-slide">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup" id="slide-4-imga">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup-arriereplan" id="slide-4-imgb">
+                    </div>
+
+                    <div class="popup-slide">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup" id="slide-5-imga">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup-arriereplan" id="slide-5-imgb">
+                    </div>
+
+                    <div class="popup-slide">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup" id="slide-6-imga">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup-arriereplan" id="slide-6-imgb">
+                    </div>
+
+                    <div class="popup-slide">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup" id="slide-7-imga">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup-arriereplan" id="slide-7-imgb">
+                    </div>
+
+                    <div class="popup-slide">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup" id="slide-8-imga">
+                    <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="image-popup-arriereplan" id="slide-8-imgb">
+                    </div>
+
+                    <div id="bouton-gauche-popup"></div>
+                    <div id="bouton-droite-popup"></div>
+                    <div class="progression-slider-popup">
+                        <div class="ligne-progression-slider" id="ligne-progression-1"></div>
+                        <div class="ligne-progression-slider" id="ligne-progression-2"></div>
+                        <div class="ligne-progression-slider" id="ligne-progression-3"></div>
+                        <div class="ligne-progression-slider" id="ligne-progression-4"></div>
+                        <div class="ligne-progression-slider" id="ligne-progression-5"></div>
+                        <div class="ligne-progression-slider" id="ligne-progression-6"></div>
+                        <div class="ligne-progression-slider" id="ligne-progression-7"></div>
+                        <div class="ligne-progression-slider" id="ligne-progression-8"></div>
+                    </div>
+
+                    
+                </div>
+                <div class="popup-partie-droite">
+                    <p class="popup-exit" id="exit-popup">×</p>
+                    <p class="popup-titre" id="popup-titre">Titre projet</p>
+                    <br>
+                    <div class="liste-popup-tag">
+                    <a class="popup-tag" id="popup-tag-1">Projet de groupe</a>
+                    <a class="popup-tag" id="popup-tag-2">Emploi Lausanne</a>
+                    <a class="popup-tag" id="popup-tag-3">Pas d'utilisation d'IA</a>
+                    <a class="popup-tag" id="popup-tag-4">Pas d'utilisation d'IA</a>
+                    </div>
+                    <hr class="popup-ligne">
+                    <p class="popup-paragraphe texte-moyen" id="popup-texte">paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe paragraphe  </p>
+                    <div id="zone-outils-utilise">
+
+                        <div class="bloc-competence"> <!-- contenu -->
+                            <img class="image-competence" id="outil-1-img" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                            <div>
+                                <a id="outil-1-nom">Nom</a>
+                                <a id="outil-1-utilisation">●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence"> <!-- contenu -->
+                            <img class="image-competence" id="outil-2-img" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                            <div>
+                                <a id="outil-2-nom">Nom</a>
+                                <a id="outil-2-utilisation">●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence"> <!-- contenu -->
+                            <img class="image-competence" id="outil-3-img" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                            <div>
+                                <a id="outil-3-nom">Nom</a>
+                                <a id="outil-3-utilisation">●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence"> <!-- contenu -->
+                            <img class="image-competence" id="outil-4-img" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                            <div>
+                                <a id="outil-4-nom">Nom</a>
+                                <a id="outil-4-utilisation">●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence"> <!-- contenu -->
+                            <img class="image-competence" id="outil-5-img" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                            <div>
+                                <a id="outil-5-nom">Nom</a>
+                                <a id="outil-5-utilisation">●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence"> <!-- contenu -->
+                            <img class="image-competence" id="outil-6-img" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                            <div>
+                                <a id="outil-6-nom">Nom</a>
+                                <a id="outil-6-utilisation">●◌◌</a>
+                            </div>
+                        </div><div class="bloc-competence"> <!-- contenu -->
+                            <img class="image-competence" id="outil-7-img" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                            <div>
+                                <a id="outil-7-nom">Nom</a>
+                                <a id="outil-7-utilisation">●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence"> <!-- contenu -->
+                            <img class="image-competence" id="outil-8-img" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
+                            <div>
+                                <a id="outil-8-nom">Nom</a>
+                                <a id="outil-8-utilisation">●◌◌</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+</main>
+
+        <footer>
+        <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
+            <div class="Generique-Espace-contenu contenu-footer"> <!-- bloc 1440 px max -->
+                <div class="mention-legales-footer"> <!-- contenu -->
+                            © 2026 Dylan Weiss — Tous droits réservés.
+                </div>
+                <div class="liens-footer"> <!-- contenu -->
+                            🞂 Prendre contact
+                </div>
+            </div>
+        </div>
+        </footer>
+
+    </body>
+</html>
