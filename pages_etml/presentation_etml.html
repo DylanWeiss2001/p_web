@@ -1,7 +1,6 @@
 <!DOCTYPE html> <!-- TOUJOURS - déclare que c'est un fichier html -->
 <html lang="fr"> <!-- TOUJOURS - défini la langue, notamment pour les traductions -->
     <head>
-
         <title>Titre de la page</title> <!-- TOUJOURS - défini le titre affiché dans le TAB par éxemple -->
         <meta charset="UTF-8"> <!-- TOUJOURS - défini le language du texte de la page (utf-8 inclu les accens par éxemple) -->
         <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- BONUS - force à zoomer correctement sur natel, et définir la largeur sur la taille de celui-ci -->
@@ -9,26 +8,18 @@
         <meta name="keywords" content="apprendre, html, css, coder, code"> <!-- OBSOLETE - mots clés pour trouver une page, ignorée depuis 2009 -->
         <meta name="author" content="John Doe"> <!-- BONUS - auteur -->
         <meta name="copyright" content="© CC BY-NC-SA 4.0"> <!-- BONUS - copyright (peu utilisé) / choisir sa licence "https://creativecommons.org/chooser/" -->
-        <link href="media/images/favicon.png" rel="icon" type="image/png"> <!-- BONUS - icone du site, peut être un .ico ou eventuellement .png ou .svg, toujours en 1:1 et idéalement 144x144 pixels, ou 32x32pixels ecrans hautes résolution -->
+        <link href="../media/images/code.png" rel="icon" type="image/png"> <!-- BONUS - icone du site, peut être un .ico ou eventuellement .png ou .svg, toujours en 1:1 et idéalement 144x144 pixels, ou 32x32pixels ecrans hautes résolution -->
         <link rel="stylesheet" type="text/css" href="../media/style.css"><!-- RECOMMANDÉ - Lien CSS -->
         <link rel="preconnect" href="https://fonts.googleapis.com"><!-- RECOMMANDÉ - Google-Font -->
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- RECOMMANDÉ - Google-Font -->
-
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@1,700&display=swap" rel="stylesheet"><!-- RECOMMANDÉ - Police -->
+        <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ledger&display=swap" rel="stylesheet">
     </head>
-
-
-
-
     <body>
-
-
         <header>
             <nav>
-                <div>
-                    <img class="logo-site" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                    <a href="Lien.html" class="boutton-nav">Portfolio Dylan Weiss</a>
-                </div>
+                <a href="../index.html">
+                    <img class="logo-site" src="../media/images/logo.png" alt="Logo Portfolio Dylan Weiss">
+                </a>
                 <div class="zone-nav">
                     <a href="../index.html" class="boutton-nav">Accueil</a>
                     <a href="presentation_etml.html" class="boutton-nav">Présentation</a>
@@ -37,207 +28,209 @@
                 </div>
             </nav>
         </header>
-
         <main>
-
-
-
-
-        <div class="Generique-Section-flex" id="espace_banniere"> <!-- Section fond noir, display column -->
-            <div class="Generique-Espace-contenu"> <!-- bloc 1440 px max -->
-                <h1 class="Titre-principal"> <!-- contenu -->
-                    Pour me présenter
-                </h1>
-                <img class="banniere" src="../media/images/fond_slide1.png" title="Infobulle" alt="Mon animal de compagnie">
-            </div>
-        </div>
-
-        <hr class="espace-sous-banniere" id="ESB-couleur1">
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
-            <div class="Generique-Espace-contenu" id="espace-presentation"> <!-- bloc 1440 px max -->
-                <div class="centrage-photo-profil">
-                    <img src="../media/images/Photo_profil.png" title="Infobulle" alt="Mon animal de compagnie">
-                </div>
-                <div class="moitie">
-                    <p class="texte-moyen">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent accumsan leo eget euismod tincidunt. Suspendisse ut porta felis. Proin posuere nisl ac tincidunt eleifend. Proin bibendum purus a metus dictum facilisis. Vivamus id vehicula neque, vel interdum mi. Nunc quis venenatis risus. Vestibulum vitae luctus nisi. Cras mollis aliquet felis</p>
+            <div class="Generique-Section-flex" id="espace_banniere"> <!-- Section fond noir, display column -->
+                <div class="Generique-Espace-contenu"> <!-- bloc 1440 px max -->
+                    <h1 class="Titre-principal"> <!-- contenu -->
+                        Pour me présenter
+                    </h1>
+                    <img class="banniere" src="../media/images/fond_slide1.png" alt="Fond dégradé">
                 </div>
             </div>
-            <div class="Generique-Espace-contenu" id="espace-presentation"> <!-- bloc 1440 px max -->
-                <div class="moitie">
-                    <h2 class="titre-secondaire">Title</h2>
-                    <p class="texte-basique">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent accumsan leo eget euismod tincidunt. Suspendisse ut porta felis. Proin posuere nisl ac tincidunt eleifend. Proin bibendum purus a metus dictum facilisis. Vivamus id vehicula neque, vel interdum mi. Nunc quis venenatis risus. Vestibulum vitae luctus nisi. Cras mollis aliquet felis, quis bibendum felis feugiat in. Morbi auctor consectetur semper. Duis id quam eu ligula dignissim gravida. Pellentesque blandit justo urna, vel gravida felis lacinia at. Cras nec augue sit amet mauris porta ornare. Donec ac justo id dui laoreet fermentum. Aenean a accumsan nibh, sit amet placerat risus. Proin fringilla.</p>
+            <hr class="espace-sous-banniere" id="ESB-couleur1">
+            <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
+                <div class="Generique-Espace-contenu" id="espace-presentation"> <!-- bloc 1440 px max -->
+                    <div class="centrage-photo-profil">
+                        <img src="../media/images/Photo_profil.png" alt="Dylan Weiss">
+                    </div>
+                    <div class="moitie">
+                        <p class="texte-moyen">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent accumsan leo eget euismod tincidunt. Suspendisse ut porta felis. Proin posuere nisl ac tincidunt eleifend. Proin bibendum purus a metus dictum facilisis. Vivamus id vehicula neque, vel interdum mi. Nunc quis venenatis risus. Vestibulum vitae luctus nisi. Cras mollis aliquet felis</p>
+                    </div>
                 </div>
-                <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="moitie">
+                <div class="Generique-Espace-contenu" id="espace-presentation"> <!-- bloc 1440 px max -->
+                    <div class="moitie">
+                        <h2 class="titre-secondaire">CFC de Médiamaticien</h2>
+                        <p class="texte-basique">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent accumsan leo eget euismod tincidunt. Suspendisse ut porta felis. Proin posuere nisl ac tincidunt eleifend. Proin bibendum purus a metus dictum facilisis. Vivamus id vehicula neque, vel interdum mi. Nunc quis venenatis risus. Vestibulum vitae luctus nisi. Cras mollis aliquet felis, quis bibendum felis feugiat in. Morbi auctor consectetur semper. Duis id quam eu ligula dignissim gravida. Pellentesque blandit justo urna, vel gravida felis lacinia at. Cras nec augue sit amet mauris porta ornare. Donec ac justo id dui laoreet fermentum. Aenean a accumsan nibh, sit amet placerat risus. Proin fringilla.</p>
+                    </div>
+                    <img src="../media/images/presentation_1.png" alt="Interface logiciel" class="moitie">
+                </div>
+                <div class="Generique-Espace-contenu" id="espace-presentation"> <!-- bloc 1440 px max -->
+                    <img src="../media/images/presentation_2.png" alt="Montagnes Suisse" class="moitie">
+                    <div class="moitie">
+                        <h2 class="titre-secondaire">Emploi Lausanne & service militaire</h2>
+                        <p class="texte-basique">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent accumsan leo eget euismod tincidunt. Suspendisse ut porta felis. Proin posuere nisl ac tincidunt eleifend. Proin bibendum purus a metus dictum facilisis. Vivamus id vehicula neque, vel interdum mi. Nunc quis venenatis risus. Vestibulum vitae luctus nisi. Cras mollis aliquet felis, quis bibendum felis feugiat in. Morbi auctor consectetur semper. Duis id quam eu ligula dignissim gravida. Pellentesque blandit justo urna, vel gravida felis lacinia at. Cras nec augue sit amet mauris porta ornare. Donec ac justo id dui laoreet fermentum. Aenean a accumsan nibh, sit amet placerat risus. Proin fringilla.</p>
+                    </div>
+                </div>
+                <div class="Generique-Espace-contenu" id="espace-presentation"> <!-- bloc 1440 px max -->
+                    <div class="moitie">
+                        <h2 class="titre-secondaire">CFC Informaticien en développement d'applications</h2>
+                        <p class="texte-basique">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent accumsan leo eget euismod tincidunt. Suspendisse ut porta felis. Proin posuere nisl ac tincidunt eleifend. Proin bibendum purus a metus dictum facilisis. Vivamus id vehicula neque, vel interdum mi. Nunc quis venenatis risus. Vestibulum vitae luctus nisi. Cras mollis aliquet felis, quis bibendum felis feugiat in. Morbi auctor consectetur semper. Duis id quam eu ligula dignissim gravida. Pellentesque blandit justo urna, vel gravida felis lacinia at. Cras nec augue sit amet mauris porta ornare. Donec ac justo id dui laoreet fermentum. Aenean a accumsan nibh, sit amet placerat risus. Proin fringilla.</p>
+                    </div>
+                    <img src="../media/images/presentation_3.png" alt="Applications" class="moitie">
+                </div>
             </div>
-            <div class="Generique-Espace-contenu" id="espace-presentation"> <!-- bloc 1440 px max -->
-                <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="moitie">
-                <div class="moitie">
-                    <h2 class="titre-secondaire">Title</h2>
-                    <p class="texte-basique">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent accumsan leo eget euismod tincidunt. Suspendisse ut porta felis. Proin posuere nisl ac tincidunt eleifend. Proin bibendum purus a metus dictum facilisis. Vivamus id vehicula neque, vel interdum mi. Nunc quis venenatis risus. Vestibulum vitae luctus nisi. Cras mollis aliquet felis, quis bibendum felis feugiat in. Morbi auctor consectetur semper. Duis id quam eu ligula dignissim gravida. Pellentesque blandit justo urna, vel gravida felis lacinia at. Cras nec augue sit amet mauris porta ornare. Donec ac justo id dui laoreet fermentum. Aenean a accumsan nibh, sit amet placerat risus. Proin fringilla.</p>
+            <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
+                <div class="Generique-Espace-contenu" id="espace-competence"> <!-- bloc 1440 px max -->
+                    <div class="titre-espace-competences"> <!-- contenu -->
+                        <h2>Compétences</h2>
+                    </div>
+                    <div id="zone-competences">
+                        <div class="bloc-competence" title="●●● Hautement pratiqué : Création et retouches régulières d'images illustratives et divers depuis de nombreuses années"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoPhotoshop.png" alt="Photoshop">
+                            <div>
+                                <a>Photoshop</a>
+                                <a>●●●</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●●● Hautement pratiqué : Motion Design / animations pour de nombreuses vidéos, que ce soit à Emploi Lausanne ou pour des projets de cours et personnels. Notions de bases apprise durant le CFC et et à nouveau Emploi Lausanne"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoAfterEffect.png" alt="AfterEffects">
+                            <div>
+                                <a>AfterEffects</a>
+                                <a>●●●</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●●● Hautement pratiqué : Utilisation des formules, macros/VBA, génération de graphiques. Création de nombreux fichiers pour ORIX PC-Assistance. organisation personnelle notamment pour gêrer mon budget et m'organiser"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoExcel.png" alt="Excel">
+                            <div>
+                                <a>Excel</a>
+                                <a>●●●</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●●● Hautement pratiqué : Différentes expérimentations au cours de nombreuses présentations. Mise en page graphiques, animations, et templates."> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoPowerPoint.png" alt="PowerPoint">
+                            <div>
+                                <a>PowerPoint</a>
+                                <a>●●●</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●●◌ Occasionnellement pratiqué : Nombreux documents créés, et notions de base apprise durante les 2 CFC (styles, table des matières, publipostage)"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoWord.png" alt="Word">
+                            <div>
+                                <a>Word</a>
+                                <a>●●◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●●◌ Occasionnellement pratiqué : Quelques notions apprise et utilisées à Emploi Lausanne, création et expérimentations de plusieurs animations vidéos en 3D notamment pour des projets personnels, et création d'un terrain réaliste à l'aide de coordonées LIDAR pour un jeu vidéo pendant plusieurs mois"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoBlender.png" alt="Blender">
+                            <div>
+                                <a>Blender</a>
+                                <a>●●◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●●◌ Occasionnellement pratiqué : Développement de plusieurs fonctions ou programmes personnel, connexion à des API en ligne, compréhension de base apprise au CPNV"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/javascript.png" alt="JavaScript">
+                            <div>
+                                <a>JavaScript</a>
+                                <a>●●◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●●◌ Occasionnellement pratiqué : Réalisation de mes deux versions du Portfolio, et apprentissage de base durant les deux CFC"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/html js css.png" alt="HTML/CSS">
+                            <div>
+                                <a>HTML/CSS</a>
+                                <a>●●◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●●◌ Occasionnellement pratiqué : Intégration d'une base de donnée pour un projet personnel, et pratiqué durant les 2 CFC."> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/SQL.png" alt="SQL">
+                            <div>
+                                <a>SQL</a>
+                                <a>●●◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Mise en place de l'API, forte utilisation quotidienne du LLM, Parfois du vibe coding."> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/GPTlogo.png" alt="API OpenAI">
+                            <div>
+                                <a>API OpenAI</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Utilisé durant le CFC de Médiamaticien, et vectorisation de deux logos"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoIllustrator.png" alt="Illustrator">
+                            <div>
+                                <a>Illustrator</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : régulièrement utilisé durant un module du CFC de Médiamaticien"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoIndesign.png" alt="InDesign">
+                            <div>
+                                <a>InDesign</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Brièvement utilisé durant un cours pour faire une maquette web"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/Figma.png" alt="Figma">
+                            <div>
+                                <a>Figma</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Brièvement utilisé pour convertir CV en PDF"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/canva.png" alt="Canva">
+                            <div>
+                                <a>Canva</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Développement de petits programmes à l'ETML"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logoCSharp.png" alt="C#">
+                            <div>
+                                <a>C#</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Développement d'un jeu sur Roblox Studio pendant plusieurs mois"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/lualogo.png" alt="Lua">
+                            <div>
+                                <a>Lua</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : expérimenté pendant plusieurs semaines en dehors de TypeScript"> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/Reactlogo.png" alt="React">
+                            <div>
+                                <a>React</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Formation d'une semaine durant un cours inter-entreprise."> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/worldpress.png" alt="WorldPress">
+                            <div>
+                                <a>WorldPress</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Retouches d'images personnelles, et utilisation durant le CFC."> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/logolightroom.png" alt="Lightroom">
+                            <div>
+                                <a>Lightroom</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                        <div class="bloc-competence" title="●◌◌ Légèrement pratiqué : Utilisation de base durant le CFC, pour faire apparaître des éléments dynamiquement sur une page web."> <!-- contenu -->
+                            <img class="image-competence" src="../media/images/icones_skills/PHPLogo.png" alt="PHP">
+                            <div>
+                                <a>PHP</a>
+                                <a>●◌◌</a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="Generique-Espace-contenu" id="espace-presentation"> <!-- bloc 1440 px max -->
-                <div class="moitie">
-                    <h2 class="titre-secondaire">Title</h2>
-                    <p class="texte-basique">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent accumsan leo eget euismod tincidunt. Suspendisse ut porta felis. Proin posuere nisl ac tincidunt eleifend. Proin bibendum purus a metus dictum facilisis. Vivamus id vehicula neque, vel interdum mi. Nunc quis venenatis risus. Vestibulum vitae luctus nisi. Cras mollis aliquet felis, quis bibendum felis feugiat in. Morbi auctor consectetur semper. Duis id quam eu ligula dignissim gravida. Pellentesque blandit justo urna, vel gravida felis lacinia at. Cras nec augue sit amet mauris porta ornare. Donec ac justo id dui laoreet fermentum. Aenean a accumsan nibh, sit amet placerat risus. Proin fringilla.</p>
-                </div>
-                <img src="../media/images/Vignettes_projets/vignette_1.png" title="Infobulle" alt="Mon animal de compagnie" class="moitie">
-            </div>
-            
-        </div>
-
-        <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
-            <div class="Generique-Espace-contenu" id="espace-competence"> <!-- bloc 1440 px max -->
-                <div class="titre-espace-competences"> <!-- contenu -->
-                            Compétences
-                </div>
-                <div id="zone-competences">
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-                    <div class="bloc-competence"> <!-- contenu -->
-                        <img class="image-competence" src="https://play-lh.googleusercontent.com/t6ylkMAgSJYab6b4ifeFEhOpifqrx_WCsSCi7dwTVF9WQq_aPogkdm9jod3BJj-yzcEdlfiwpvYa49WLpq_k" title="Infobulle" alt="Mon animal de compagnie">
-                        <div>
-                            <a>Nom</a>
-                            <a>●◌◌</a>
-                        </div>
-                    </div>
-
-                </div>
-        </div>
-
-
-
-
-            
         </main>
-        
         <footer>
-        <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
-            <div class="Generique-Espace-contenu contenu-footer"> <!-- bloc 1440 px max -->
-                <div class="mention-legales-footer"> <!-- contenu -->
-                            <p>© 2026 Dylan Weiss — Tous droits réservés.</p>
-                </div>
-                <div class="liens-footer"> <!-- contenu -->
-                            <p>Pour me présenter</p>
-                            <p>🞂 Prendre contact</p>
+            <div class="Generique-Section-flex"> <!-- Section fond noir, display column -->
+                <div class="Generique-Espace-contenu contenu-footer"> <!-- bloc 1440 px max -->
+                    <div class="mention-legales-footer"> <!-- contenu -->
+                                <p>© 2026 Dylan Weiss — Tous droits réservés.</p>
+                    </div>
+                    <div class="liens-footer"> <!-- contenu -->
+                        <a href="presentation_etml.html">Pour me présenter</a>
+                        <a href="contact_etml.html">🞂 Prendre contact</a>
+                    </div>
                 </div>
             </div>
-        </div>
         </footer>
-
-
-
-
-
-
-
-
-
-
-
-
     </body>
 </html>
