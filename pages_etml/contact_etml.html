@@ -1,12 +1,11 @@
 <!DOCTYPE html> <!-- TOUJOURS - déclare que c'est un fichier html -->
 <html lang="fr"> <!-- TOUJOURS - défini la langue, notamment pour les traductions -->
     <head>
-        <title>Titre de la page</title> <!-- TOUJOURS - défini le titre affiché dans le TAB par éxemple -->
+        <title>Portfolio Dylan Weiss</title> <!-- TOUJOURS - défini le titre affiché dans le TAB par éxemple -->
         <meta charset="UTF-8"> <!-- TOUJOURS - défini le language du texte de la page (utf-8 inclu les accens par éxemple) -->
         <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- BONUS - force à zoomer correctement sur natel, et définir la largeur sur la taille de celui-ci -->
-        <meta name="description" content="Une description de la page..."> <!-- BONUS - Donne une description de la page pour les robots et ce qui est affiché sous le titre dans un moteur de recherche (155-158 caractères optimals et rédaction précise?) -->
-        <meta name="keywords" content="apprendre, html, css, coder, code"> <!-- OBSOLETE - mots clés pour trouver une page, ignorée depuis 2009 -->
-        <meta name="author" content="John Doe"> <!-- BONUS - auteur -->
+        <meta name="description" content="Site de portfolio Dylan Weiss"> <!-- BONUS - Donne une description de la page pour les robots et ce qui est affiché sous le titre dans un moteur de recherche (155-158 caractères optimals et rédaction précise?) -->
+        <meta name="author" content="Dylan Weiss"> <!-- BONUS - auteur -->
         <meta name="copyright" content="© CC BY-NC-SA 4.0"> <!-- BONUS - copyright (peu utilisé) / choisir sa licence "https://creativecommons.org/chooser/" -->
         <link href="../media/images/code.png" rel="icon" type="image/png"> <!-- BONUS - icone du site, peut être un .ico ou eventuellement .png ou .svg, toujours en 1:1 et idéalement 144x144 pixels, ou 32x32pixels ecrans hautes résolution -->
         <link rel="stylesheet" type="text/css" href="../media/style.css"><!-- RECOMMANDÉ - Lien CSS -->
@@ -41,33 +40,39 @@
                     <div class="ligne-formulaire">
                         <div class="case-formulaire"> <!-- contenu -->
                             <div class="texte-basique"><a>Nom</a><a class="etoile-formulaire-obligatoire">*</a><br></div>
-                            <input type="text" placeholder="" required>
+                            <label for="Nom">Nom</label>
+                            <input name="Nom" type="text" placeholder="" required>
                         </div>
                         <div class="case-formulaire"> <!-- contenu -->
                             <div class="texte-basique"><a>Prénom</a><a class="etoile-formulaire-obligatoire">*</a><br></div>
-                            <input type="text" placeholder="" required>
+                            <label for="Prénom">Prénom</label>
+                            <input name="Prénom" type="text" placeholder="" required>
                         </div>
                     </div>
                     <div class="ligne-formulaire"> <!-- bloc 1440 px max -->
                         <div class="case-formulaire"> <!-- contenu -->
                             <div class="texte-basique"><a>Moyen de contact</a><a class="etoile-formulaire-obligatoire">*</a><br></div>
-                            <input type="text" placeholder="E-mail, numéro, whatsapp..." required>
+                            <label for="Moyen de contact">Moyen de contact</label>
+                            <input name="Moyen de contact" type="text" placeholder="E-mail, numéro, whatsapp..." required>
                         </div>
                         <div class="case-formulaire"> <!-- contenu -->
                             <a class="texte-basique">Entreprise</a><br>
-                            <input type="text">
+                            <label for="Entreprise">Entreprise</label>
+                            <input name="Entreprise" type="text">
                         </div>
                     </div>
                     <div class="ligne-formulaire"> <!-- bloc 1440 px max -->
                         <div class="case-formulaire"> <!-- contenu -->
                             <a class="texte-basique">Message</a><br>
-                            <textarea rows="20"></textarea>
+                            <label for="Message">Message</label>
+                            <textarea name="Message" rows="20"></textarea>
                         </div>
                     </div>
                     <div class="ligne-formulaire"> <!-- bloc 1440 px max -->
                         <div class="case-formulaire"> <!-- contenu -->
                             <hr>
-                            <button type="submit" id="bouton-envoyer">Envoyer ❯</button>
+                            <label for="Envoyer">Envoyer</label>
+                            <button name="Envoyer" type="submit" id="bouton-envoyer">Envoyer ❯</button>
                         </div>
                     </div>
                 </div>
